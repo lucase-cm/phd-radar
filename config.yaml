@@ -70,8 +70,7 @@ sources:
   abg:
     enabled: true
     # one search per term on ABG's "Sujet de Thèse" listing ("" = everything, newest first)
-    # ABG ignores keyword search, so we page through the newest thesis topics and filter locally
-    search: [""]
+    # the whole board (all offer types) is read every run and filtered locally
     max_pages: 20
   cnrs:
     enabled: true

@@ -14,6 +14,9 @@ from bs4 import BeautifulSoup
 
 from .core import Http, Offer, card_text, clean, links_matching
 
+NOTES: dict[str, str] = {}  # sources can leave a note for the status table
+NOTES_INFO: dict[str, str] = {}
+
 PHD_RX = re.compile(r"(?<![-\w])(?<!post )(ph\.?\s?d|doctora|doctoral|th[eè]se|thesis|doktorand|promovend)", re.I)
 POSTDOC_RX = re.compile(r"post[\s-]?doc|post[\s-]?doctora", re.I)
 
@@ -66,41 +69,47 @@ ABG = "https://emploi.abg.asso.fr"
 
 
 def abg(http: Http, cfg: dict) -> list[Offer]:
-    """ABG's listing is filled by a form POST to /fr/candidatOffres/recherche.
-    Offer type 2 = 'Sujet de Thèse'. One search per keyword, newest first."""
+    """ABG's listing is filled by a form POST to /fr/candidatOffres/recherche/page/N.
+    The whole board is only a few hundred offers, so we read every page (50 per page,
+    newest first) and keep thesis topics locally."""
     out: dict[str, Offer] = {}
     http.try_soup(f"{ABG}/fr/candidatOffres")  # get a session cookie, like a browser would
-    for kw in cfg.get("search", [""]):
-        for page in range(1, cfg.get("max_pages", 3) + 1):
-            form = {"page": str(page), "orderBy": "updated_at_desc", "autoload": "0",
-                    "criteria[mot_cle]": kw, "criteria[id_type_offre]": "2", "reset_all": "0"}
-            try:
-                r = http.post(f"{ABG}/fr/candidatOffres/recherche", data=form,
-                              headers={"X-Requested-With": "XMLHttpRequest",
-                                       "Referer": f"{ABG}/fr/candidatOffres"})
-                r.raise_for_status()
-            except Exception:
-                break
-            soup = BeautifulSoup(r.text, "lxml")
-            n = 0
-            for href, a in links_matching(soup, ABG + "/fr/", r"/candidatOffres/show/id_offre/\d+"):
-                oid = re.search(r"id_offre/(\d+)", href).group(1)
-                title = clean(a.get_text(" "))
-                if oid in out or len(title) < 8:
-                    continue
-                ctx = card_text(a, 5, 900)
-                # each card reads "<title> <institution> Thèse|Stage|Emploi <city>…"; keep theses only
-                kind = re.search(r"\s(Thèse|Stage|Emploi)\s", ctx[len(title):][:250])
-                if not kind or kind.group(1) != "Thèse" or is_postdoc(title):
-                    n += 1  # still counts as a result for pagination
-                    out.setdefault("skip:" + oid, None)
-                    continue
-                m = re.search(r"(\d{2}/\d{2}/\d{4})", ctx)
-                out[oid] = Offer(source="ABG", title=title, url=f"{ABG}/fr/candidatOffres/show/id_offre/{oid}",
-                                 summary=ctx, posted=m.group(1) if m else "", uid=f"abg:{oid}")
-                n += 1
-            if n == 0:
-                break
+    total_pages = cfg.get("max_pages", 20)
+    for page in range(1, total_pages + 1):
+        form = {"orderBy": "date_publication_desc", "autoload": "0", "reset_all": "0",
+                "criteria[nb_offres_list]": "50", "criteria[id_type_offre]": "2"}
+        try:
+            r = http.post(f"{ABG}/fr/candidatOffres/recherche/page/{page}", data=form,
+                          headers={"X-Requested-With": "XMLHttpRequest",
+                                   "Referer": f"{ABG}/fr/candidatOffres"})
+            r.raise_for_status()
+        except Exception:
+            break
+        soup = BeautifulSoup(r.text, "lxml")
+        if page == 1:
+            tot = soup.select_one(".offresNbr strong")
+            per = len({m for m in re.findall(r"id_offre/(\d+)", r.text)}) or 10
+            if tot and tot.get_text(strip=True).isdigit():
+                total_pages = min(total_pages, -(-int(tot.get_text(strip=True)) // per))
+        n = 0
+        for href, a in links_matching(soup, ABG + "/fr/", r"/candidatOffres/show/id_offre/\d+"):
+            oid = re.search(r"id_offre/(\d+)", href).group(1)
+            title = clean(a.get_text(" "))
+            if oid in out or "skip:" + oid in out or len(title) < 8:
+                continue
+            n += 1
+            ctx = card_text(a, 5, 900)
+            # each card reads "<title> <institution> Thèse|Stage|Emploi <city>…"; keep theses only
+            kind = re.search(r"\s(Thèse|Stage|Emploi)\s", ctx[len(title):][:250])
+            if not kind or kind.group(1) != "Thèse" or is_postdoc(title):
+                out["skip:" + oid] = None
+                continue
+            m = re.search(r"(\d{2}/\d{2}/\d{4})", ctx)
+            out[oid] = Offer(source="ABG", title=title, url=f"{ABG}/fr/candidatOffres/show/id_offre/{oid}",
+                             summary=ctx, posted=m.group(1) if m else "", uid=f"abg:{oid}")
+        if n == 0:
+            break
+    NOTES_INFO["abg"] = f"{total_pages} pages read"
     return [o for o in out.values() if o is not None]
 
 
@@ -145,7 +154,6 @@ def cnrs(http: Http, cfg: dict) -> list[Offer]:
 
 
 # ---------------------------------------------------------------- CEA (INSTN thesis catalogue, WordPress REST API)
-NOTES: dict[str, str] = {}  # sources can leave a note for the status table
 
 
 def cea(http: Http, cfg: dict) -> list[Offer]:
