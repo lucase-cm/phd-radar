@@ -1,0 +1,38 @@
+{
+ "run_at": "2026-11-30T19:30+00:00",
+ "sources": [
+  {
+   "source": "abg",
+   "ok": true,
+   "count": 45,
+   "new": 39,
+   "matched": 14,
+   "seconds": 52.4,
+   "error": "",
+   "note": ""
+  }
+ ],
+ "http_log": [
+  "200    42453B GET https://emploi.abg.asso.fr/fr/candidatOffres",
+  "200    23978B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/1",
+  "200    24466B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/2",
+  "200    24466B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/3",
+  "200    26354B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/4",
+  "200    26057B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/5",
+  "200    25448B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/6",
+  "200    26050B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/7",
+  "200    25479B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/8",
+  "200    25664B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/9",
+  "200    26526B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/10",
+  "200    25533B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/11",
+  "200    25575B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/12",
+  "200    26327B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/13",
+  "200    26155B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/14",
+  "200    25328B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/15",
+  "200    26395B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/16",
+  "200    26225B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/17",
+  "200    25929B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/18",
+  "200    24766B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/19",
+  "200    24307B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/20"
+ ]
+}
