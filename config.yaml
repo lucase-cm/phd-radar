@@ -70,8 +70,9 @@ sources:
   abg:
     enabled: true
     # one search per term on ABG's "Sujet de Thèse" listing ("" = everything, newest first)
-    # the whole board (all offer types) is read every run and filtered locally
-    max_pages: 20
+    # the whole board (all offer types, ~10 per page) is read every run and filtered locally;
+    # the scraper stops early once it has read the number of pages ABG reports
+    max_pages: 60
   cnrs:
     enabled: true
   cea:
