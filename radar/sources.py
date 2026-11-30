@@ -294,7 +294,25 @@ def academicpositions(http: Http, cfg: dict) -> list[Offer]:
     return list(out.values())
 
 
+# ---------------------------------------------------------------- Email alerts (EURAXESS, FindAPhD, Academic Positions)
+def email_alerts(http: Http, cfg: dict) -> list[Offer]:
+    """Offers from saved-search alert emails in your own inbox (see radar/email_alerts.py)."""
+    from . import email_alerts as ea
+    try:
+        offers, info = ea.fetch(cfg)
+    except ea.NotConfigured as e:
+        NOTES["email_alerts"] = str(e)
+        return []
+    if not offers:
+        NOTES["email_alerts"] = f"No offers found in alert emails ({info})"
+    return offers
+
+
 SOURCES = {
     "adum": adum, "abg": abg, "cnrs": cnrs, "cea": cea, "inria": inria,
     "euraxess": euraxess, "findaphd": findaphd, "academicpositions": academicpositions,
+    "email_alerts": email_alerts,
 }
+
+# Sources whose offers already come from your own saved searches: always shown as matches
+PRE_FILTERED = {"email_alerts"}

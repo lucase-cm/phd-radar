@@ -80,8 +80,14 @@ sources:
     # read from the site's public WordPress API; empty between campaigns (topics appear ~Dec–Jan)
   inria:
     enabled: true
-  # EURAXESS, FindAPhD and Academic Positions block automated requests (HTTP 403).
-  # Use their built-in email alerts instead (see README); left here in case that changes.
+  # Reads saved-search alert emails (EURAXESS, FindAPhD, Academic Positions) from a Gmail
+  # inbox. Needs the ALERTS_EMAIL and ALERTS_PASSWORD repo secrets; see README.
+  email_alerts:
+    enabled: true
+    days_back: 21          # how far back to look in the inbox each run
+    sites: [EURAXESS, FindAPhD, Academic Positions]
+
+  # Direct scraping of these three is off: they block automated requests (HTTP 403).
   euraxess:
     enabled: false
     queries: ["computer science", "machine learning", "artificial intelligence", "deep learning"]

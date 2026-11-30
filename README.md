@@ -9,11 +9,26 @@ Every day, PhD Radar collects PhD offers from European and French sources and fl
 | CNRS | Doctoral contracts on emploi.cnrs.fr |
 | CEA | Thesis catalogue on instn.cea.fr |
 | Inria | PhD positions on jobs.inria.fr |
+| Email alerts | EURAXESS, FindAPhD and Academic Positions, via the alert emails they send you |
 
-EURAXESS, FindAPhD and Academic Positions are off by default (`enabled: false` in `config.yaml`) because they block automated requests (HTTP 403). Their own email alerts cover them better:
-- **EURAXESS**: run a search (e.g. "machine learning", researcher profile R1), then use "Save search / Get alerts" (needs a free EURAXESS account).
-- **FindAPhD**: run a search for computer science in Europe, then click "Email me PhDs like these".
-- **Academic Positions**: filter by PhD and computer science, then "Create job alert".
+EURAXESS, FindAPhD and Academic Positions block automated requests, so the radar doesn't scrape them. Instead it reads the **alert emails** those sites send for your saved searches.
+
+### Setting up email alerts (one-time)
+
+1. **Mailbox.** Create a Gmail account just for alerts (recommended), or use your own.
+2. **App password.** Turn on 2-Step Verification for that account, then go to <https://myaccount.google.com/apppasswords>, create an app password named "phd-radar", and copy the 16 characters.
+3. **Repo secrets.** In the repo, go to **Settings → Secrets and variables → Actions → New repository secret** and add:
+   - `ALERTS_EMAIL`: the Gmail address
+   - `ALERTS_PASSWORD`: the app password, with the spaces removed
+4. **Saved-search alerts**, all sent to that address:
+   - **EURAXESS**: create a free account, search jobs (e.g. "machine learning", researcher profile "First Stage Researcher (R1)"), then save the search with email alerts on.
+   - **FindAPhD**: create an account, search Computer Science in Europe (or by country), then click "Email me PhDs like these" / create a PhD alert.
+   - **Academic Positions**: create an account, filter by PhD position and Computer Science, then "Create job alert".
+5. Run the workflow once (Actions → PhD Radar → Run workflow). The "Source status" table shows how many alert emails were read.
+
+The radar opens the mailbox read-only: it never marks anything as read, deletes or sends anything. It looks back 21 days (`email_alerts.days_back`). Offers from your alerts always appear as matches (tagged "your alert"), because you already filtered them when you set up each search. Postdocs are still dropped.
+
+If you use your personal Gmail instead, the app password gives full access to it. A separate account is safer.
 
 CEA publishes its thesis catalogue each winter (usually December–January). Outside that window the source shows "Catalogue currently empty", which is normal.
 

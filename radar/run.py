@@ -13,11 +13,16 @@ import yaml
 
 from .core import Http, Matcher, Offer
 from .render import write_feed, write_page
-from .sources import NOTES, SOURCES
+from .sources import NOTES, PRE_FILTERED, SOURCES
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "offers.json"
 STATUS = ROOT / "data" / "status.json"
+
+
+def _excluded(matcher: Matcher, title: str) -> bool:
+    from .core import fold
+    return any(rx.search(fold(title)) for _, rx in matcher.exc)
 
 
 def main(only: list[str] | None = None) -> int:
@@ -42,10 +47,13 @@ def main(only: list[str] | None = None) -> int:
             new = 0
             for o in offers:
                 o.matched = matcher.match(o.title, o.summary)
+                if not o.matched and name in PRE_FILTERED and not _excluded(matcher, o.title):
+                    o.matched = ["your alert"]
                 prev = store.get(o.uid)
                 d = o.to_dict()
                 d["first_seen"] = prev["first_seen"] if prev else today
                 d["last_seen"] = today
+                d["src_key"] = name
                 if not prev:
                     new += 1
                 store[o.uid] = d
@@ -71,7 +79,7 @@ def main(only: list[str] | None = None) -> int:
     ok_sources = {s["source"] for s in status if s["ok"]}
     cutoff = (now - timedelta(days=cfg.get("expire_after_days", 45))).strftime("%Y-%m-%d")
     for uid in list(store):
-        src = uid.split(":")[0]
+        src = store[uid].get("src_key", uid.split(":")[0])
         if src in ok_sources and store[uid]["last_seen"] < cutoff:
             del store[uid]
 

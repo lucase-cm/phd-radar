@@ -55,6 +55,8 @@ jobs:
         if: ${{ inputs.probe == '' }}
         env:
           RADAR_DEBUG_DIR: ${{ inputs.debug && 'debug' || '' }}
+          ALERTS_EMAIL: ${{ secrets.ALERTS_EMAIL }}
+          ALERTS_PASSWORD: ${{ secrets.ALERTS_PASSWORD }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python -m radar.run ${{ inputs.only }}
       - name: Save debug pages to the 'debug' branch
