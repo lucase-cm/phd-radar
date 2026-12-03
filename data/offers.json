@@ -7265,6 +7265,21 @@
   "uid": "adum:77905",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77905"
  },
+ "adum:77907": {
+  "deadline": "",
+  "first_seen": "2026-12-03",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-03",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Développement dun modèle multi-omique de risque de cancer du sein fondé sur la biologie de lhôte et le séquençage à longues lectures de lADN salivaire natif",
+  "title": "Développement dun modèle multi-omique de risque de cancer du sein fondé sur la biologie de lhôte et le séquençage à longues lectures de lADN salivaire natif",
+  "uid": "adum:77907",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77907"
+ },
  "adum:77921": {
   "deadline": "",
   "first_seen": "2026-12-03",
@@ -13281,6 +13296,21 @@
   "uid": "cnrs:UMR5213-DELDAL-039",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5213-DELDAL-039/Default.aspx"
  },
+ "cnrs:UMR5224-ETICOR-001": {
+  "deadline": "",
+  "first_seen": "2026-12-03",
+  "institution": "",
+  "last_seen": "2026-12-03",
+  "location": "France",
+  "matched": [],
+  "posted": "Thu, 03 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "Doctorant (H/F) : calcul de cartes orthogonales pour la génération de maillages (MONTBONNOT ST MARTIN - Alpes) Ref:UMR5224-ETICOR-001",
+  "uid": "cnrs:UMR5224-ETICOR-001",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5224-ETICOR-001/Default.aspx"
+ },
  "cnrs:UMR5269-CATPIC-010": {
   "deadline": "",
   "first_seen": "2026-12-02",
@@ -13984,6 +14014,21 @@
   "title": "Thèse : Intelligence artificielle dans les systèmes temps réel (H/F) (TOULOUSE - Occitanie Ouest) Ref:UPR8001-TOMKLO-002",
   "uid": "cnrs:UPR8001-TOMKLO-002",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UPR8001-TOMKLO-002/Default.aspx"
+ },
+ "cnrs:UPR8521-ADRTOU-009": {
+  "deadline": "",
+  "first_seen": "2026-12-03",
+  "institution": "",
+  "last_seen": "2026-12-03",
+  "location": "France",
+  "matched": [],
+  "posted": "Wed, 07 Oct 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "Thèse H/F Développement de méthodes numériques pour la simulation des écoulements diphasiques avec résolution des interfaces et saut des propriétés (PERPIGNAN - Occitanie Est) Ref:UPR8521-ADRTOU-009",
+  "uid": "cnrs:UPR8521-ADRTOU-009",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UPR8521-ADRTOU-009/Default.aspx"
  },
  "cnrs:UPR8521-NAOAUT-015": {
   "deadline": "",
