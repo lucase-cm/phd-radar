@@ -4609,6 +4609,21 @@
   "uid": "adum:77479",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77479"
  },
+ "adum:77480": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Intégration de la santé sexuelle au parcours de soin psychiatrique à ladolescence : Évaluation de limpact, de limplémentation et adaptation dun programme de formation des professionnels de santé.",
+  "title": "Intégration de la santé sexuelle au parcours de soin psychiatrique à ladolescence : Évaluation de limpact, de limplémentation et adaptation dun programme de formation des professionnels de santé.",
+  "uid": "adum:77480",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77480"
+ },
  "adum:77481": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -6804,6 +6819,21 @@
   "uid": "adum:77828",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77828"
  },
+ "adum:77830": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Répertoire international des signatures mutationnelles et des expositions associées chez les patients atteints d'un cancer colorectal d'apparition précoce et tardive",
+  "title": "Répertoire international des signatures mutationnelles et des expositions associées chez les patients atteints d'un cancer colorectal d'apparition précoce et tardive",
+  "uid": "adum:77830",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77830"
+ },
  "adum:77832": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -7233,6 +7263,36 @@
   "uid": "adum:77890",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77890"
  },
+ "adum:77893": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Fonctionnalisation catalytique des huiles végétales et développement de matériaux denrobage pour engrais à libération contrôlée",
+  "title": "Fonctionnalisation catalytique des huiles végétales et développement de matériaux denrobage pour engrais à libération contrôlée",
+  "uid": "adum:77893",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77893"
+ },
+ "adum:77894": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Valorisation de lhuile de poisson issue de coproduits marins : caractérisation, purification et fonctionnalisation pour produire des monomères et matériaux biosourcés durables.",
+  "title": "Valorisation de lhuile de poisson issue de coproduits marins : caractérisation, purification et fonctionnalisation pour produire des monomères et matériaux biosourcés durables.",
+  "uid": "adum:77894",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77894"
+ },
  "adum:77899": {
   "deadline": "",
   "first_seen": "2026-12-03",
@@ -7269,7 +7329,7 @@
   "deadline": "",
   "first_seen": "2026-12-03",
   "institution": "ADUM · adumR",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location": "France",
   "matched": [],
   "posted": "",
@@ -7295,6 +7355,21 @@
   "uid": "adum:77907",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77907"
  },
+ "adum:77910": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Monitoring de structure en environnement sévère : tomographie passive dondes élastiques par réseaux de Bragg sur fibre optique",
+  "title": "Monitoring de structure en environnement sévère : tomographie passive dondes élastiques par réseaux de Bragg sur fibre optique",
+  "uid": "adum:77910",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77910"
+ },
  "adum:77921": {
   "deadline": "",
   "first_seen": "2026-12-03",
@@ -7309,6 +7384,23 @@
   "title": "Modélisation et simulation numérique des essaims d'abeilles",
   "uid": "adum:77921",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77921"
+ },
+ "adum:77922": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [
+   "generative"
+  ],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Diffusion générative contrainte par la physique pour la fusion de simulations d'écoulements et de mesures PIV/PTV : représentations multi-échelles en ondelettes et estimation fonctionnelle du score",
+  "title": "Diffusion générative contrainte par la physique pour la fusion de simulations d'écoulements et de mesures PIV/PTV : représentations multi-échelles en ondelettes et estimation fonctionnelle du score",
+  "uid": "adum:77922",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77922"
  },
  "adum:77928": {
   "deadline": "",
@@ -7326,6 +7418,21 @@
   "title": "Injection de connaissances métier dans les poids des LLM",
   "uid": "adum:77928",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77928"
+ },
+ "adum:77942": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Accélération laser-plasma sans déphasage par impulsions supraluminiques et ultra-courtes.",
+  "title": "Accélération laser-plasma sans déphasage par impulsions supraluminiques et ultra-courtes.",
+  "uid": "adum:77942",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77942"
  },
  "cea:1737192": {
   "deadline": "",
@@ -13604,7 +13711,7 @@
   "deadline": "",
   "first_seen": "2026-11-26",
   "institution": "",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-04",
   "location": "France",
   "matched": [],
   "posted": "Fri, 02 Oct 2026",
@@ -13798,6 +13905,21 @@
   "title": "Doctorat sur &quot;Sonde quantique pour des signaux cosmologiques&quot;(H/F) (PARIS 05 - Île-de-France) Ref:UMR8023-TAKKON-007",
   "uid": "cnrs:UMR8023-TAKKON-007",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8023-TAKKON-007/Default.aspx"
+ },
+ "cnrs:UMR8023-YIFHE-001": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "Fri, 04 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "Doctorat en physique théorique (H/F) (PARIS 05 - Île-de-France) Ref:UMR8023-YIFHE-001",
+  "uid": "cnrs:UMR8023-YIFHE-001",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8023-YIFHE-001/Default.aspx"
  },
  "cnrs:UMR8044-JOECAU-006": {
   "deadline": "",
@@ -14426,5 +14548,50 @@
   "title": "PhD Position F/M Numerical modelling of honeybee clusters",
   "uid": "inria:2026-10784",
   "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10784"
+ },
+ "inria:2026-10787": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "Inria",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "Inria",
+  "src_key": "inria",
+  "summary": "PhD Position F/M Action Detection for improving autism diagnosis Job reference : 2026-10787 Town/city : Sophia Antipolis Inria Team : STARS Deadline to apply : 2027-01-04",
+  "title": "PhD Position F/M Action Detection for improving autism diagnosis",
+  "uid": "inria:2026-10787",
+  "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10787"
+ },
+ "inria:2026-10788": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "Inria",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "Inria",
+  "src_key": "inria",
+  "summary": "PhD Position F/M Semantic Communications for People Re-Identification based on Multiple Camera Flow Analysis Job reference : 2026-10788 Town/city : Sophia Antipolis Inria Team : STARS Deadline to apply : 2027-01-04",
+  "title": "PhD Position F/M Semantic Communications for People Re-Identification based on Multiple Camera Flow Analysis",
+  "uid": "inria:2026-10788",
+  "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10788"
+ },
+ "inria:2026-10791": {
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "institution": "Inria",
+  "last_seen": "2026-12-04",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "Inria",
+  "src_key": "inria",
+  "summary": "PhD Position F/M Foundational models for understanding plant-insect interactions using video-monitoring tools. Job reference : 2026-10791 Town/city : Sophia Antipolis Inria Team : STARS Deadline to apply : 2027-01-04",
+  "title": "PhD Position F/M Foundational models for understanding plant-insect interactions using video-monitoring tools.",
+  "uid": "inria:2026-10791",
+  "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791"
  }
 }
