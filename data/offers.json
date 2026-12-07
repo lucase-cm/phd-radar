@@ -2877,6 +2877,24 @@
   "uid": "abg:141145",
   "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141145"
  },
+ "abg:141175": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "",
+  "last_seen": "2026-12-07",
+  "location": "",
+  "matched": [
+   "informatique",
+   "robotique"
+  ],
+  "posted": "07/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "Trustworthy Vision–Language–Action Models for Autonomous Driving Centre Inria de Paris Thèse Paris , Ile-de-France , France Scientific Context Recent advances in multimodal foundation models are opening new directions for autonomous driving by connecting visual perception, language-based reasoning, and action generation. Vision–Language–Action (VLA) models e ... Expertises scientifiques : Informatique - Robotique Mots clés : Vision-Language-Action, Multimodal Foundation Models, Autonomous Driving, Temporal Reasoning, Spatial Grounding, Driving Decision-Making, Trajectory Planning, Trustworthy ",
+  "title": "Trustworthy Vision–Language–Action Models for Autonomous Driving",
+  "uid": "abg:141175",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141175"
+ },
  "adum:61622": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -3232,6 +3250,21 @@
   "title": "Ciblage du récepteur de l'autophagie p62 pour réguler la protéaphagie à l'aide de molécules chimiques chimériques de type AUTOTAC et Dendrimères",
   "uid": "adum:76691",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76691"
+ },
+ "adum:76787": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Évolution du substrat et électrophysiologie de la Fibrillation auriculaire",
+  "title": "Évolution du substrat et électrophysiologie de la Fibrillation auriculaire",
+  "uid": "adum:76787",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76787"
  },
  "adum:76853": {
   "deadline": "",
@@ -5876,6 +5909,21 @@
   "uid": "adum:77668",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77668"
  },
+ "adum:77669": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Exploiter les vulnérabilités métaboliques associées au complexe GATOR1 pour surmonter la résistance thérapeutique dans le cancer du poumon",
+  "title": "Exploiter les vulnérabilités métaboliques associées au complexe GATOR1 pour surmonter la résistance thérapeutique dans le cancer du poumon",
+  "uid": "adum:77669",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77669"
+ },
  "adum:77672": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -6065,7 +6113,7 @@
   "posted": "",
   "source": "ADUM",
   "src_key": "adum",
-  "summary": "Analyse comparative de l'immunogénicité, de la protection et de la mémoire conférées par des vaccins anti-Orthopoxvirus selon la voie d'administration sous-cutanée et scarification cutanée.",
+  "summary": "Innovation thérapeutique : du fondamental à l'appliqué - ITFA n°569 Modalités de candidature IDMIT - Immunological Diseases, Microbiology and Innovative Therapies - UMR Spécialite Immunologie ☛ Analyse comparative de l'immunogénicité, de la protection et de la mémoire conférées par des vaccins anti-Orthopoxvirus selon la voie d'administration sous-cutanée et scarification cutanée. Comparative analysis of the immunogenicity, protection and memory conferred by anti-orthopoxvirus vaccines based on the route of administration subcutaneous, skin scarification.",
   "title": "Analyse comparative de l'immunogénicité, de la protection et de la mémoire conférées par des vaccins anti-Orthopoxvirus selon la voie d'administration sous-cutanée et scarification cutanée.",
   "uid": "adum:77701",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77701"
@@ -7325,6 +7373,21 @@
   "uid": "adum:77901",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77901"
  },
+ "adum:77904": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "**De T2K à Hyper-Kamiokande : vers des mesures de précision des oscillations de neutrinos**",
+  "title": "**De T2K à Hyper-Kamiokande : vers des mesures de précision des oscillations de neutrinos**",
+  "uid": "adum:77904",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77904"
+ },
  "adum:77905": {
   "deadline": "",
   "first_seen": "2026-12-03",
@@ -7433,6 +7496,21 @@
   "title": "Accélération laser-plasma sans déphasage par impulsions supraluminiques et ultra-courtes.",
   "uid": "adum:77942",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77942"
+ },
+ "adum:77953": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Caractérisation instrumentée et contextuelle de lexposition aux impacts crâniens en boxe olympique de haut niveau au regard du risque neurotraumatique",
+  "title": "Caractérisation instrumentée et contextuelle de lexposition aux impacts crâniens en boxe olympique de haut niveau au regard du risque neurotraumatique",
+  "uid": "adum:77953",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77953"
  },
  "cea:1737192": {
   "deadline": "",
@@ -13300,6 +13378,36 @@
   "uid": "cea:1739545",
   "url": "https://instn.cea.fr/en/these/kinetics-of-irradiation-defects-in-ni-fe-alloys/"
  },
+ "cea:1743028": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "CEA",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "2026-12-07",
+  "source": "CEA",
+  "src_key": "cea",
+  "summary": "Matériaux et applications, Physique de l’état condensé, chimie et nanosciences, Physique du solide, surfaces et interfaces, Sciences pour l’ingénieur — Le transport atomique dans les matériaux cristallins contrôle les cinétiques d'évolution microstructurale et joue un rôle crucial dans le vieillissement des matériaux, en impactant leurs propriétés thermomécaniques. Ce transport est lui-même gouverné par les concentrations des défauts ponctuels et leurs constantes de saut à l'échelle atomique, deux grandeurs reliées aux énergies libres de formation et de migration des défauts impliqués. Dans le",
+  "title": "Étude du transport atomique dans des carbures et alliages ferritiques concentrés par des méthodes de Monte Carlo cinétique avancées",
+  "uid": "cea:1743028",
+  "url": "https://instn.cea.fr/these/etude-du-transport-atomique-dans-des-carbures-et-alliages-ferritiques-concentres-par-des-methodes-de-monte-carlo-cinetique-avancees/"
+ },
+ "cea:1743029": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "CEA",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "2026-12-07",
+  "source": "CEA",
+  "src_key": "cea",
+  "summary": "Condensed matter physics, chemistry &amp; nanosciences, Engineering sciences, Materials and applications, Solid state physics, surfaces and interfaces — Atomic transport in crystalline materials controls microstructural evolution kinetics and plays a crucial role in material ageing by affecting their thermomechanical properties. This transport is itself governed by the concentrations of point defects and their jump frequencies at the atomic scale, two quantities related to the free energies of formation and migration of the defects involved. In ordered compounds and concentrated alloys, correl",
+  "title": "Atomic transport in carbides and concentrated ferritic alloys: an advanced kinetic Monte Carlo study »",
+  "uid": "cea:1743029",
+  "url": "https://instn.cea.fr/en/these/atomic-transport-in-carbides-and-concentrated-ferritic-alloys-an-advanced-kinetic-monte-carlo-study/"
+ },
  "cnrs:UAR3278-NATTOL-039": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -13555,6 +13663,21 @@
   "uid": "cnrs:UMR5506-GANGOW-021",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5506-GANGOW-021/Default.aspx"
  },
+ "cnrs:UMR5553-PHICHO-012": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "Mon, 07 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "Thèse de doctorat sur les apports de l’observation de la terre pour évaluer les tendances à long terme de l'état écologique des prairies Natura 2000 en Europe (H/F) (GRENOBLE - Alpes) Ref:UMR5553-PHICHO-012",
+  "uid": "cnrs:UMR5553-PHICHO-012",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5553-PHICHO-012/Default.aspx"
+ },
  "cnrs:UMR5557-BEABIG-048": {
   "deadline": "",
   "first_seen": "2026-12-02",
@@ -13569,6 +13692,21 @@
   "title": "Offre de Thèse (H/F) Écologie des Nocardia en France, de l’environnement à la clinique : persistance, virulence et phénotypes d’antibiorésistance (LYON 08 - Rhône Auvergne) Ref:UMR5557-BEABIG-048",
   "uid": "cnrs:UMR5557-BEABIG-048",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5557-BEABIG-048/Default.aspx"
+ },
+ "cnrs:UMR5558-NATARB-120": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "Mon, 07 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "Doctorant (H/F) Rôle des différents types de mutations dans la divergence des génomes de deux passereaux et dans l'évolution de la régulation des gènes au cours de la spéciation (VILLEURBANNE - Rhône Auvergne) Ref:UMR5558-NATARB-120",
+  "uid": "cnrs:UMR5558-NATARB-120",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5558-NATARB-120/Default.aspx"
  },
  "cnrs:UMR5600-CARWEH-007": {
   "deadline": "",
@@ -13659,6 +13797,21 @@
   "title": "thèse en communication quantique H/F (NICE - Côte Azur) Ref:UMR7010-OLIALI-007",
   "uid": "cnrs:UMR7010-OLIALI-007",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7010-OLIALI-007/Default.aspx"
+ },
+ "cnrs:UMR7030-KAIKLA-001": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "Mon, 07 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "doctorant-e H/F : Scalable Smart-Contract Verification by Guided Reduction (VILLETANEUSE - Île-de-France) Ref:UMR7030-KAIKLA-001",
+  "uid": "cnrs:UMR7030-KAIKLA-001",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7030-KAIKLA-001/Default.aspx"
  },
  "cnrs:UMR7030-MUNMIT-002": {
   "deadline": "",
@@ -13890,6 +14043,21 @@
   "title": "Doctorant (H/F) (PARIS 05 - Île-de-France) Ref:UMR7590-FREDAT-004",
   "uid": "cnrs:UMR7590-FREDAT-004",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7590-FREDAT-004/Default.aspx"
+ },
+ "cnrs:UMR7648-ALEALV-006": {
+  "deadline": "",
+  "first_seen": "2026-12-07",
+  "institution": "",
+  "last_seen": "2026-12-07",
+  "location": "France",
+  "matched": [],
+  "posted": "Mon, 07 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "&quot;Doctorant en modélisation de l’interaction plasma-paroi pour la propulsion électrique (H/F) (PALAISEAU - Île-de-France) Ref:UMR7648-ALEALV-006",
+  "uid": "cnrs:UMR7648-ALEALV-006",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7648-ALEALV-006/Default.aspx"
  },
  "cnrs:UMR8023-TAKKON-007": {
   "deadline": "",
