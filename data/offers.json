@@ -3429,6 +3429,21 @@
   "uid": "adum:77033",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77033"
  },
+ "adum:77040": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "DÉBRUITAGE INTELLIGENT DES MESURES ACOUSTIQUES POUR LA LOCALISATION DE SOURCES SONORES PAR DRONE",
+  "title": "DÉBRUITAGE INTELLIGENT DES MESURES ACOUSTIQUES POUR LA LOCALISATION DE SOURCES SONORES PAR DRONE",
+  "uid": "adum:77040",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77040"
+ },
  "adum:77045": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -3936,6 +3951,21 @@
   "title": "Recherche de la résonance géante de paires dans les noyaux lourds dans 2 nouvelles voies: neutron-proton et proton-proton.",
   "uid": "adum:77364",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77364"
+ },
+ "adum:77365": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Développement de méthodes daide à la décision prescriptive et doptimisation sous incertitude pour la maintenance et le pilotage",
+  "title": "Développement de méthodes daide à la décision prescriptive et doptimisation sous incertitude pour la maintenance et le pilotage",
+  "uid": "adum:77365",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77365"
  },
  "adum:77366": {
   "deadline": "",
@@ -6409,6 +6439,21 @@
   "uid": "adum:77743",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77743"
  },
+ "adum:77744": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Contrôle du colmatage par ultrasons dans une puce microfluidique de filtration",
+  "title": "Contrôle du colmatage par ultrasons dans une puce microfluidique de filtration",
+  "uid": "adum:77744",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77744"
+ },
  "adum:77747": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -6704,6 +6749,36 @@
   "uid": "adum:77796",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77796"
  },
+ "adum:77799": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "La polyglutamylation des microtubules, un facteur méconnu dans le développement des tauopathies",
+  "title": "La polyglutamylation des microtubules, un facteur méconnu dans le développement des tauopathies",
+  "uid": "adum:77799",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77799"
+ },
+ "adum:77803": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Des génomes aux cycles biogéochimiques de la planète : rechercher les principes d'émergence des organisations et des fonctions du vivant",
+  "title": "Des génomes aux cycles biogéochimiques de la planète : rechercher les principes d'émergence des organisations et des fonctions du vivant",
+  "uid": "adum:77803",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77803"
+ },
  "adum:77805": {
   "deadline": "",
   "first_seen": "2026-11-27",
@@ -6881,6 +6956,21 @@
   "title": "Répertoire international des signatures mutationnelles et des expositions associées chez les patients atteints d'un cancer colorectal d'apparition précoce et tardive",
   "uid": "adum:77830",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77830"
+ },
+ "adum:77831": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Démonstration et analyse des performances d'une fibre à très large cur dopé synthétisée par voie poudre pour des lasers de forte puissance",
+  "title": "Démonstration et analyse des performances d'une fibre à très large cur dopé synthétisée par voie poudre pour des lasers de forte puissance",
+  "uid": "adum:77831",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77831"
  },
  "adum:77832": {
   "deadline": "",
@@ -7433,6 +7523,21 @@
   "uid": "adum:77910",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77910"
  },
+ "adum:77916": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Mécanismes de défense génomique : diversité et impacts sur lévolution des génomes",
+  "title": "Mécanismes de défense génomique : diversité et impacts sur lévolution des génomes",
+  "uid": "adum:77916",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77916"
+ },
  "adum:77921": {
   "deadline": "",
   "first_seen": "2026-12-03",
@@ -7526,6 +7631,53 @@
   "title": "Résolution géométrique des systèmes polynomiaux sur les petits corps finis",
   "uid": "adum:77962",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77962"
+ },
+ "adum:77979": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [
+   "ia"
+  ],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Approches dIA agentique pour la coordination intelligente du transport sanitaire",
+  "title": "Approches dIA agentique pour la coordination intelligente du transport sanitaire",
+  "uid": "adum:77979",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77979"
+ },
+ "adum:77986": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Capteurs passifs pour le suivi d'agents pathogènes et de composés chimiques indésirables dans les eaux desservies dans un établissement hospitalier",
+  "title": "Capteurs passifs pour le suivi d'agents pathogènes et de composés chimiques indésirables dans les eaux desservies dans un établissement hospitalier",
+  "uid": "adum:77986",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77986"
+ },
+ "adum:77994": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Plasticité des comportements migratoires du saumon atlantique (Salmo salar) face aux contraintes thermiques et hydrologiques : implication pour la survie et la dynamique de montaison",
+  "title": "Plasticité des comportements migratoires du saumon atlantique (Salmo salar) face aux contraintes thermiques et hydrologiques : implication pour la survie et la dynamique de montaison",
+  "uid": "adum:77994",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77994"
  },
  "cea:1737192": {
   "deadline": "",
@@ -13678,6 +13830,21 @@
   "uid": "cnrs:UMR5506-GANGOW-021",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5506-GANGOW-021/Default.aspx"
  },
+ "cnrs:UMR5519-NATLAW-051": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "Tue, 08 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "H/F Doctorant &quot;Étude expérimentale de l’hydrodynamique et des transferts de matière dans les colonnes à bulles en régime hétérogène&quot; (GIERES - Alpes) Ref:UMR5519-NATLAW-051",
+  "uid": "cnrs:UMR5519-NATLAW-051",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5519-NATLAW-051/Default.aspx"
+ },
  "cnrs:UMR5553-PHICHO-012": {
   "deadline": "",
   "first_seen": "2026-12-07",
@@ -14073,6 +14240,21 @@
   "title": "&quot;Doctorant en modélisation de l’interaction plasma-paroi pour la propulsion électrique (H/F) (PALAISEAU - Île-de-France) Ref:UMR7648-ALEALV-006",
   "uid": "cnrs:UMR7648-ALEALV-006",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7648-ALEALV-006/Default.aspx"
+ },
+ "cnrs:UMR8023-JULMAN-008": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "Tue, 08 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "Doctorat sur &quot;Étude de la dynamique des états de Floquet dans les isolants cristallins topologiques&quot;(H/F) (PARIS 05 - Île-de-France) Ref:UMR8023-JULMAN-008",
+  "uid": "cnrs:UMR8023-JULMAN-008",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8023-JULMAN-008/Default.aspx"
  },
  "cnrs:UMR8023-TAKKON-007": {
   "deadline": "",
