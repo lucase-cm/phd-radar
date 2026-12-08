@@ -2895,6 +2895,36 @@
   "uid": "abg:141175",
   "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141175"
  },
+ "abg:141177": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "",
+  "last_seen": "2026-12-08",
+  "location": "",
+  "matched": [],
+  "posted": "08/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "Protéases épithéliales et hypersensibilité viscérale dans les maladies inflammatoires chroniques de l'intestin en rémission Université de Sherbrooke Thèse Sherbrooke, Canada Les maladies inflammatoires de l'intestin (MII) sont fréquemment associées à des douleurs abdominales persistantes, même lorsque l'inflammation est contrôlée et que la maladie est en rémission. De ... Expertises scientifiques : Biochimie - Biologie Ref. ABG-141177 08/12/2026 Sujet de Thèse Contrat doctoral",
+  "title": "Protéases épithéliales et hypersensibilité viscérale dans les maladies inflammatoires chroniques de l'intestin en rémission",
+  "uid": "abg:141177",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141177"
+ },
+ "abg:141192": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "",
+  "last_seen": "2026-12-08",
+  "location": "",
+  "matched": [],
+  "posted": "08/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "Video-based Vibrating Motion Extraction using Enhanced Optical Flow Reinforced with Particles Methods Université Gustave Eiffel Thèse Nantes , Pays de la Loire , France Context and objectives Full-field vibration measurement of bridges, wind turbines or mechanical assemblies is central to structural health monitoring. Conventional vibration-based Structural Health Monitoring (SHM) tech ... Expertises scientifiques : Mathématiques - Science de la donnée (stockage, sécurité, mesure, analyse) Mots clés : optical flow, vibration extraction, LBM, Ref. ABG-141192 08/12/2026 Sujet de Thèse Financemen",
+  "title": "Video-based Vibrating Motion Extraction using Enhanced Optical Flow Reinforced with Particles Methods",
+  "uid": "abg:141192",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141192"
+ },
  "adum:61622": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -3740,6 +3770,21 @@
   "title": "Origines évolutives des enhancers exoniques",
   "uid": "adum:77287",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77287"
+ },
+ "adum:77290": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Développement de stratégies d'échafaudage moléculaire pour la détermination structurale de petites protéines par cryo-EM et la caractérisation d'inhibiteurs.",
+  "title": "Développement de stratégies d'échafaudage moléculaire pour la détermination structurale de petites protéines par cryo-EM et la caractérisation d'inhibiteurs.",
+  "uid": "adum:77290",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77290"
  },
  "adum:77293": {
   "deadline": "",
@@ -6143,7 +6188,7 @@
   "posted": "",
   "source": "ADUM",
   "src_key": "adum",
-  "summary": "Innovation thérapeutique : du fondamental à l'appliqué - ITFA n°569 Modalités de candidature IDMIT - Immunological Diseases, Microbiology and Innovative Therapies - UMR Spécialite Immunologie ☛ Analyse comparative de l'immunogénicité, de la protection et de la mémoire conférées par des vaccins anti-Orthopoxvirus selon la voie d'administration sous-cutanée et scarification cutanée. Comparative analysis of the immunogenicity, protection and memory conferred by anti-orthopoxvirus vaccines based on the route of administration subcutaneous, skin scarification.",
+  "summary": "Analyse comparative de l'immunogénicité, de la protection et de la mémoire conférées par des vaccins anti-Orthopoxvirus selon la voie d'administration sous-cutanée et scarification cutanée.",
   "title": "Analyse comparative de l'immunogénicité, de la protection et de la mémoire conférées par des vaccins anti-Orthopoxvirus selon la voie d'administration sous-cutanée et scarification cutanée.",
   "uid": "adum:77701",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77701"
@@ -7649,6 +7694,21 @@
   "uid": "adum:77979",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77979"
  },
+ "adum:77982": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Caractérisation des réponses mécanobiologiques cutanées sous charge mécanique",
+  "title": "Caractérisation des réponses mécanobiologiques cutanées sous charge mécanique",
+  "uid": "adum:77982",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77982"
+ },
  "adum:77986": {
   "deadline": "",
   "first_seen": "2026-12-08",
@@ -7678,6 +7738,36 @@
   "title": "Plasticité des comportements migratoires du saumon atlantique (Salmo salar) face aux contraintes thermiques et hydrologiques : implication pour la survie et la dynamique de montaison",
   "uid": "adum:77994",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77994"
+ },
+ "adum:77999": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Structuration automatique des données de santé à partir des dossiers médicaux électroniques par une chaîne de traitement hybride associant règles déterministes et grands modèles de langage : application à l'identification des toxicités des traitements du cancer du sein",
+  "title": "Structuration automatique des données de santé à partir des dossiers médicaux électroniques par une chaîne de traitement hybride associant règles déterministes et grands modèles de langage : application à l'identification des toxicités des traitements du cancer du sein",
+  "uid": "adum:77999",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77999"
+ },
+ "adum:78000": {
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-08",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Risque de toxicités neurovasculaires de la radiothérapie intracrânienne en pédiatrie",
+  "title": "Risque de toxicités neurovasculaires de la radiothérapie intracrânienne en pédiatrie",
+  "uid": "adum:78000",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=78000"
  },
  "cea:1737192": {
   "deadline": "",
