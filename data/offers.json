@@ -2925,6 +2925,21 @@
   "uid": "abg:141192",
   "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141192"
  },
+ "abg:141197": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "",
+  "last_seen": "2026-12-09",
+  "location": "",
+  "matched": [],
+  "posted": "09/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "Développement de mécanisme relatif à la stabilisation de solutions d’isolations alternatives au SF6 ICBMS (UMR CNRS 5246) Thèse Villeurbanne , Auvergne-Rhône-Alpes , France Thèse en Collaboration avec ICBMS Lyon, GE Vernova et IMT Mines Albi GE Vernova est une société mondiale du secteur de l’énergie s'appuyant sur plus de 130 ans d'expérience dans la résolution ... Expertises scientifiques : Chimie Mots clés : Chimie, Fluor, Analyse, Ref. ABG-141197 09/12/2026 Sujet de Thèse Financement public/privé",
+  "title": "Développement de mécanisme relatif à la stabilisation de solutions d’isolations alternatives au SF6",
+  "uid": "abg:141197",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141197"
+ },
  "adum:61622": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -5762,11 +5777,12 @@
   "deadline": "",
   "first_seen": "2026-11-26",
   "institution": "ADUM · adumR",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-09",
   "location": "France",
   "matched": [],
   "posted": "",
   "source": "ADUM",
+  "src_key": "adum",
   "summary": "génération d'états intriqués multi-photons avec des nano-OPOs",
   "title": "génération d'états intriqués multi-photons avec des nano-OPOs",
   "uid": "adum:77635",
@@ -7527,7 +7543,7 @@
   "deadline": "",
   "first_seen": "2026-12-03",
   "institution": "ADUM · adumR",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "location": "France",
   "matched": [],
   "posted": "",
@@ -7583,6 +7599,21 @@
   "uid": "adum:77916",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77916"
  },
+ "adum:77918": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Plasmons dans l'infrarouge pour modifier des réactions électrochimiques",
+  "title": "Plasmons dans l'infrarouge pour modifier des réactions électrochimiques",
+  "uid": "adum:77918",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77918"
+ },
  "adum:77921": {
   "deadline": "",
   "first_seen": "2026-12-03",
@@ -7614,6 +7645,21 @@
   "title": "Diffusion générative contrainte par la physique pour la fusion de simulations d'écoulements et de mesures PIV/PTV : représentations multi-échelles en ondelettes et estimation fonctionnelle du score",
   "uid": "adum:77922",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77922"
+ },
+ "adum:77926": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Un milieu naturel voué à la disparition. Le cas des glaciers : approches éthiques au-delà de la prévention.",
+  "title": "Un milieu naturel voué à la disparition. Le cas des glaciers : approches éthiques au-delà de la prévention.",
+  "uid": "adum:77926",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77926"
  },
  "adum:77928": {
   "deadline": "",
@@ -7647,6 +7693,21 @@
   "uid": "adum:77942",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77942"
  },
+ "adum:77943": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Synthèse contrôlée de structures organiques complexes par des cascades radicalaires et des réactions promues par le titane",
+  "title": "Synthèse contrôlée de structures organiques complexes par des cascades radicalaires et des réactions promues par le titane",
+  "uid": "adum:77943",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77943"
+ },
  "adum:77953": {
   "deadline": "",
   "first_seen": "2026-12-07",
@@ -7661,6 +7722,36 @@
   "title": "Caractérisation instrumentée et contextuelle de lexposition aux impacts crâniens en boxe olympique de haut niveau au regard du risque neurotraumatique",
   "uid": "adum:77953",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77953"
+ },
+ "adum:77954": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Nouvelles transformations en chimie organométallique polaire : réactions de Reformatsky atypiques et cyclisation dalcynoamides",
+  "title": "Nouvelles transformations en chimie organométallique polaire : réactions de Reformatsky atypiques et cyclisation dalcynoamides",
+  "uid": "adum:77954",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77954"
+ },
+ "adum:77956": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Nouvelles approches pour la découverte d'endoperoxydes antiparasitaires",
+  "title": "Nouvelles approches pour la découverte d'endoperoxydes antiparasitaires",
+  "uid": "adum:77956",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77956"
  },
  "adum:77962": {
   "deadline": "",
@@ -7694,6 +7785,36 @@
   "uid": "adum:77979",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77979"
  },
+ "adum:77980": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Vers des LEDs III-nitrures ultra-efficaces émettant dans le rouge",
+  "title": "Vers des LEDs III-nitrures ultra-efficaces émettant dans le rouge",
+  "uid": "adum:77980",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77980"
+ },
+ "adum:77981": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Endommagement des vernis et matériaux de consolidation appliqués aux uvres patrimoniales sous sollicitations thermiques et/ou hygrothermiques extrêmes",
+  "title": "Endommagement des vernis et matériaux de consolidation appliqués aux uvres patrimoniales sous sollicitations thermiques et/ou hygrothermiques extrêmes",
+  "uid": "adum:77981",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77981"
+ },
  "adum:77982": {
   "deadline": "",
   "first_seen": "2026-12-08",
@@ -7724,6 +7845,21 @@
   "uid": "adum:77986",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77986"
  },
+ "adum:77992": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Contraindre la structure du noyau avec la photoproduction exclusive de mésons vecteurs en collisions ultrapériphériques AA dans LHCb",
+  "title": "Contraindre la structure du noyau avec la photoproduction exclusive de mésons vecteurs en collisions ultrapériphériques AA dans LHCb",
+  "uid": "adum:77992",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77992"
+ },
  "adum:77994": {
   "deadline": "",
   "first_seen": "2026-12-08",
@@ -7738,6 +7874,21 @@
   "title": "Plasticité des comportements migratoires du saumon atlantique (Salmo salar) face aux contraintes thermiques et hydrologiques : implication pour la survie et la dynamique de montaison",
   "uid": "adum:77994",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77994"
+ },
+ "adum:77998": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Du bruit de soufflerie à la transition vers la turbulence hypersonique",
+  "title": "Du bruit de soufflerie à la transition vers la turbulence hypersonique",
+  "uid": "adum:77998",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77998"
  },
  "adum:77999": {
   "deadline": "",
@@ -7768,6 +7919,21 @@
   "title": "Risque de toxicités neurovasculaires de la radiothérapie intracrânienne en pédiatrie",
   "uid": "adum:78000",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=78000"
+ },
+ "adum:78002": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Construction et déconstruction de fonctions de type amide à laide de complexes de métaux alcalino-terreux",
+  "title": "Construction et déconstruction de fonctions de type amide à laide de complexes de métaux alcalino-terreux",
+  "uid": "adum:78002",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=78002"
  },
  "cea:1737192": {
   "deadline": "",
@@ -14330,6 +14496,21 @@
   "title": "Apprentissage automatique frugal et théorie de la fonctionnelle de la densité pour la conception de matériaux catalytiques durables (H/F) (NANCY - Centre Est) Ref:UMR7198-MELDOG-061",
   "uid": "cnrs:UMR7198-MELDOG-061",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7198-MELDOG-061/Default.aspx"
+ },
+ "cnrs:UMR7253-JULMOR-008": {
+  "deadline": "",
+  "first_seen": "2026-12-09",
+  "institution": "",
+  "last_seen": "2026-12-09",
+  "location": "France",
+  "matched": [],
+  "posted": "Wed, 09 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "Doctorant en réseaux neuronaux ultra-basse précision pour la vision événementielle embarquée H/F (COMPIEGNE - Hauts De France) Ref:UMR7253-JULMOR-008",
+  "uid": "cnrs:UMR7253-JULMOR-008",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7253-JULMOR-008/Default.aspx"
  },
  "cnrs:UMR7271-GUIURV-001": {
   "deadline": "",
