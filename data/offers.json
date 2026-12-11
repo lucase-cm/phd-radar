@@ -8220,6 +8220,36 @@
   "uid": "adum:78030",
   "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=78030"
  },
+ "adum:78038": {
+  "deadline": "",
+  "first_seen": "2026-12-11",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-11",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "LEARNING-AUGMENTED OPTIMIZATION FOR ONLINE NETWORK DESIGN",
+  "title": "LEARNING-AUGMENTED OPTIMIZATION FOR ONLINE NETWORK DESIGN",
+  "uid": "adum:78038",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=78038"
+ },
+ "adum:78041": {
+  "deadline": "",
+  "first_seen": "2026-12-11",
+  "institution": "ADUM · adumR",
+  "last_seen": "2026-12-11",
+  "location": "France",
+  "matched": [],
+  "posted": "",
+  "source": "ADUM",
+  "src_key": "adum",
+  "summary": "Learning Algorithms for the Design of Undeceivable Policies",
+  "title": "Learning Algorithms for the Design of Undeceivable Policies",
+  "uid": "adum:78041",
+  "url": "https://adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=78041"
+ },
  "cea:1737192": {
   "deadline": "",
   "first_seen": "2026-12-03",
@@ -15051,6 +15081,21 @@
   "title": "Doctorant (H/F) en chimie des matériaux (VERSAILLES - Île-de-France) Ref:UMR8180-ANNDOL-002",
   "uid": "cnrs:UMR8180-ANNDOL-002",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8180-ANNDOL-002/Default.aspx"
+ },
+ "cnrs:UMR8181-OLIMEN-005": {
+  "deadline": "",
+  "first_seen": "2026-12-11",
+  "institution": "",
+  "last_seen": "2026-12-11",
+  "location": "France",
+  "matched": [],
+  "posted": "Fri, 11 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "H/F Thèse Chimie des Matériaux oxydes (VILLENEUVE D ASCQ - Hauts De France) Ref:UMR8181-OLIMEN-005",
+  "uid": "cnrs:UMR8181-OLIMEN-005",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8181-OLIMEN-005/Default.aspx"
  },
  "cnrs:UMR8197-VALHER-267": {
   "deadline": "",
