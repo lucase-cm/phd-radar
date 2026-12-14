@@ -3015,6 +3015,39 @@
   "uid": "abg:141230",
   "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141230"
  },
+ "abg:141237": {
+  "deadline": "",
+  "first_seen": "2026-12-14",
+  "institution": "",
+  "last_seen": "2026-12-14",
+  "location": "",
+  "matched": [
+   "machine learning",
+   "data science"
+  ],
+  "posted": "14/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "Non-Convex Geometry of Inverse Problems over the Continuum CentraleSupélec Thèse Gif-sur-Yvette , Ile-de-France , France Recovering structured signals from coarse and distorted measurements is a ubiquitous yet challenging task in signal processing and machine learning. Many such problems amount to reconstructing a sparse measure, made of r point sources with amplitudes ... Expertises scientifiques : Mathématiques - Sciences de l’ingénieur - Télécommunications Mots clés : theoretical data science, estimation theory, optimization, signal processing for communications Ref. ABG-141237 14/12/2026 S",
+  "title": "Non-Convex Geometry of Inverse Problems over the Continuum",
+  "uid": "abg:141237",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141237"
+ },
+ "abg:141238": {
+  "deadline": "",
+  "first_seen": "2026-12-14",
+  "institution": "",
+  "last_seen": "2026-12-14",
+  "location": "",
+  "matched": [],
+  "posted": "14/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "Taming the Sample Complexity Barrier in Quantum State Tomography CentraleSupélec Thèse Gif-sur-Yvette , Ile-de-France , France Context Quantum state tomography reconstructs the state of a quantum system from measurements performed on many identically prepared copies. Without prior knowledge, the number of copies needed grows exponentially with the size of the system [8]. F ... Expertises scientifiques : Mathématiques - Sciences de l’ingénieur - Télécommunications Mots clés : quantum information, estimation theory, super-resolution, statistical signal processing Ref. ABG-141238 14/12/2026 Sujet",
+  "title": "Taming the Sample Complexity Barrier in Quantum State Tomography",
+  "uid": "abg:141238",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141238"
+ },
  "adum:61622": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -14444,6 +14477,23 @@
   "uid": "cnrs:UMR5120-ANNDEC-002",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5120-ANNDEC-002/Default.aspx"
  },
+ "cnrs:UMR5128-ARAALI-001": {
+  "deadline": "",
+  "first_seen": "2026-12-14",
+  "institution": "",
+  "last_seen": "2026-12-14",
+  "location": "France",
+  "matched": [
+   "intelligence artificielle"
+  ],
+  "posted": "Mon, 14 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "Doctorant en intelligence artificielle appliquée à la synthèse des polymères (H/F) (VILLEURBANNE - Rhône Auvergne) Ref:UMR5128-ARAALI-001",
+  "uid": "cnrs:UMR5128-ARAALI-001",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5128-ARAALI-001/Default.aspx"
+ },
  "cnrs:UMR5149-CAMBLA-004": {
   "deadline": "",
   "first_seen": "2026-11-26",
@@ -15205,6 +15255,21 @@
   "title": "H/F Métabolisme sociotechnique des centres de données / poste de doctorant (PARIS 13 - Île-de-France) Ref:UMR8236-PETCHA-001",
   "uid": "cnrs:UMR8236-PETCHA-001",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8236-PETCHA-001/Default.aspx"
+ },
+ "cnrs:UMR8259-VANLAN-005": {
+  "deadline": "",
+  "first_seen": "2026-12-14",
+  "institution": "",
+  "last_seen": "2026-12-14",
+  "location": "France",
+  "matched": [],
+  "posted": "Mon, 14 Dec 2026",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "Doctorants Macroéconomie quantitative et modélisation structurelle H/F (PARIS 07 - Île-de-France) Ref:UMR8259-VANLAN-005",
+  "uid": "cnrs:UMR8259-VANLAN-005",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8259-VANLAN-005/Default.aspx"
  },
  "cnrs:UMR8263-MAXWER-001": {
   "deadline": "",
