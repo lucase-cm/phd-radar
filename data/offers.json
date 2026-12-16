@@ -14423,6 +14423,40 @@
   "uid": "cea:1752116",
   "url": "https://instn.cea.fr/en/these/timing-predictability-meets-security-reasoning-about-timing-non-interference-in-out-of-order-processors/"
  },
+ "cea:1753235": {
+  "deadline": "",
+  "first_seen": "2026-12-16",
+  "institution": "CEA",
+  "last_seen": "2026-12-16",
+  "location": "France",
+  "matched": [
+   "informatique"
+  ],
+  "posted": "2026-12-16",
+  "source": "CEA",
+  "src_key": "cea",
+  "summary": "Energie, thermique, combustion, écoulements, Informatique et logiciels, Sciences pour l’ingénieur — Ce travail vise à comprendre l’effet d’échelle dans l’accélération de flammes d’hydrogène prémélangées, un enjeu critique pour la sécurité des infrastructures industrielles (réacteurs nucléaires, électrolyseurs, navires, avions). L’étude s’appuiera sur des campagnes expérimentales historiques, comme celles menées à l’institut Kurchatov dans les dispositifs MiniRUT et RUT [Dorofeev et al. 1999] , ainsi que sur des travaux récents analysés avec l’outil AVBP [Vermorel et al. 2017]. Elle se concentr",
+  "title": "Identification de groupements adimensionnels pour l’accélération de flammes hydrogène prémélangées : approche expérimentale et numérique",
+  "uid": "cea:1753235",
+  "url": "https://instn.cea.fr/these/identification-de-groupements-adimensionnels-pour-lacceleration-de-flammes-hydrogene-premelangees-approche-experimentale-et-numerique/"
+ },
+ "cea:1753236": {
+  "deadline": "",
+  "first_seen": "2026-12-16",
+  "institution": "CEA",
+  "last_seen": "2026-12-16",
+  "location": "France",
+  "matched": [
+   "computer science"
+  ],
+  "posted": "2026-12-16",
+  "source": "CEA",
+  "src_key": "cea",
+  "summary": "Computer science and software, Engineering sciences, Thermal energy, combustion, flows — This work aims to understand the scale effect in the acceleration of premixed hydrogen flames, a critical issue for the safety of industrial infrastructure (nuclear reactors, electrolysers, ships, aeroplanes). The study will draw on historical experimental campaigns, such as those conducted at the Kurchatov Institute in the MiniRUT and RUT facilities [Dorofeev et al. 1999], as well as on recent work analysed using the AVBP tool [Vermorel et al. 2017]. It will focus on two regimes: subsonic relative to fres",
+  "title": "Dimensionless numbers related to scaling of Hydrogen/Air premixed flame acceleration: Experiments and modelling",
+  "uid": "cea:1753236",
+  "url": "https://instn.cea.fr/en/these/dimensionless-numbers-related-to-scaling-of-hydrogen-air-premixed-flame-acceleration-experiments-and-modelling/"
+ },
  "cnrs:UAR3278-NATTOL-039": {
   "deadline": "",
   "first_seen": "2026-11-26",
