@@ -3153,6 +3153,24 @@
   "uid": "abg:141289",
   "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141289"
  },
+ "abg:141291": {
+  "deadline": "",
+  "first_seen": "2026-12-18",
+  "institution": "",
+  "last_seen": "2026-12-18",
+  "location": "",
+  "matched": [
+   "donnees massives",
+   "ia"
+  ],
+  "posted": "18/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "Thèse CIFRE (H/F) – Analyse de données massives, modélisation hybride et pilotage énergétique intelligent des bâtiments tertiaires publics par IA et IoT Laboratoire CERTES (Centre d’Études et de Recherche en Thermique, Environnement et Systèmes – EA 3481), Université Paris-Est Créteil (UPEC), en partenariat pressenti avec la Ville de Paris. Thèse Créteil (94) et Paris (75) – Île-de-France. , Ile-de-France , France Contexte et enjeux : La maîtrise des consommations énergétiques et l’adaptation au changement climatique des bâtiments tertiaires publics (établissements scolaires, bâtiments adminis",
+  "title": "Thèse CIFRE (H/F) – Analyse de données massives, modélisation hybride et pilotage énergétique intelligent des bâtiments tertiaires publics par IA et IoT",
+  "uid": "abg:141291",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141291"
+ },
  "adum:61622": {
   "deadline": "",
   "first_seen": "2026-11-26",
