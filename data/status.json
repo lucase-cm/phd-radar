@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-20T16:21+00:00",
+ "run_at": "2026-12-20T22:18+00:00",
  "sources": [
   {
    "source": "adum",
@@ -14,9 +14,9 @@
    "source": "abg",
    "ok": true,
    "count": 152,
-   "new": 1,
+   "new": 0,
    "matched": 28,
-   "seconds": 112.0,
+   "seconds": 108.5,
    "error": "",
    "note": ""
   },
@@ -26,18 +26,19 @@
    "count": 26,
    "new": 0,
    "matched": 1,
-   "seconds": 2.0,
+   "seconds": 2.5,
    "error": "",
    "note": ""
   },
   {
    "source": "cea",
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 404,
    "new": 0,
-   "matched": 0,
-   "seconds": 393.9,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)"
+   "matched": 61,
+   "seconds": 431.1,
+   "error": "",
+   "note": ""
   },
   {
    "source": "inria",
@@ -45,7 +46,7 @@
    "count": 13,
    "new": 0,
    "matched": 1,
-   "seconds": 3.5,
+   "seconds": 1.1,
    "error": "",
    "note": ""
   },
@@ -55,7 +56,7 @@
    "count": 0,
    "new": 0,
    "matched": 0,
-   "seconds": 0.9,
+   "seconds": 0.3,
    "error": "error: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'"
   }
  ],
@@ -104,14 +105,16 @@
   "200    18975B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/40",
   "200   273932B GET https://emploi.cnrs.fr/Rss/Offres.ashx",
   "ERR https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
-  "ERR https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
   "200     5908B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name",
-  "ERR https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=2&_fields=id,name HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
   "200     3302B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=2&_fields=id,name",
   "200        2B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=3&_fields=id,name",
-  "ERR https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=1&_fields=id,date,modified,link,title,excerpt,content,thematique-these HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
-  "ERR https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=1&_fields=id,date,modified,link,title,excerpt,content,thematique-these HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
-  "ERR https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=1&_fields=id,date,modified,link,title,excerpt,content,thematique-these HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
-  "200   292184B GET https://jobs.inria.fr/public/classic/en/offres"
+  "200   259842B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=1&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
+  "ERR https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=2&_fields=id,date,modified,link,title,excerpt,content,thematique-these HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
+  "200   272472B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=2&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
+  "200   260703B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=3&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
+  "200   267102B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=4&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
+  "200     8308B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=5&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
+  "400      156B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=6&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
+  "200   292181B GET https://jobs.inria.fr/public/classic/en/offres"
  ]
 }
