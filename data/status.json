@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T22:03+00:00",
+ "run_at": "2026-12-20T10:14+00:00",
  "sources": [
   {
    "source": "adum",
@@ -13,10 +13,10 @@
   {
    "source": "abg",
    "ok": true,
-   "count": 154,
+   "count": 151,
    "new": 0,
-   "matched": 29,
-   "seconds": 101.8,
+   "matched": 28,
+   "seconds": 107.5,
    "error": "",
    "note": ""
   },
@@ -26,19 +26,18 @@
    "count": 26,
    "new": 0,
    "matched": 1,
-   "seconds": 2.0,
+   "seconds": 1.5,
    "error": "",
    "note": ""
   },
   {
    "source": "cea",
-   "ok": true,
-   "count": 404,
+   "ok": false,
+   "count": 0,
    "new": 0,
-   "matched": 61,
-   "seconds": 29.8,
-   "error": "",
-   "note": ""
+   "matched": 0,
+   "seconds": 254.9,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)"
   },
   {
    "source": "inria",
@@ -46,7 +45,7 @@
    "count": 13,
    "new": 0,
    "matched": 1,
-   "seconds": 0.8,
+   "seconds": 1.4,
    "error": "",
    "note": ""
   },
@@ -56,12 +55,12 @@
    "count": 0,
    "new": 0,
    "matched": 0,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "error": "error: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'"
   }
  ],
  "http_log": [
-  "200   185699B GET https://adum.fr/as/ed/propositionFR.pl?site=adumR",
+  "200   180713B GET https://adum.fr/as/ed/propositionFR.pl?site=adumR",
   "200    42453B GET https://emploi.abg.asso.fr/fr/candidatOffres",
   "200    25334B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/1",
   "200    24446B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/2",
@@ -97,23 +96,19 @@
   "200    25773B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/32",
   "200    25780B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/33",
   "200    25570B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/34",
-  "200    24669B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/35",
-  "200    25398B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/36",
-  "200    25007B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/37",
-  "200    24468B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/38",
-  "200    24557B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/39",
-  "200     8528B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/40",
-  "200     8528B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/41",
-  "200   276189B GET https://emploi.cnrs.fr/Rss/Offres.ashx",
+  "200    24362B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/35",
+  "200    26334B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/36",
+  "200    24091B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/37",
+  "200    24351B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/38",
+  "200    18975B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/39",
+  "200    18975B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/40",
+  "200   273932B GET https://emploi.cnrs.fr/Rss/Offres.ashx",
   "200     5908B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name",
   "200     3302B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=2&_fields=id,name",
   "200        2B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=3&_fields=id,name",
-  "200   259842B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=1&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   272472B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=2&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   260703B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=3&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   267102B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=4&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200     8308B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=5&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "400      156B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=6&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   303461B GET https://jobs.inria.fr/public/classic/en/offres"
+  "ERR https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=1&_fields=id,date,modified,link,title,excerpt,content,thematique-these HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
+  "ERR https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=1&_fields=id,date,modified,link,title,excerpt,content,thematique-these HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
+  "ERR https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=1&_fields=id,date,modified,link,title,excerpt,content,thematique-these HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
+  "200   292195B GET https://jobs.inria.fr/public/classic/en/offres"
  ]
 }
