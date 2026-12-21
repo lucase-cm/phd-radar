@@ -3186,6 +3186,56 @@
   "uid": "abg:141301",
   "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141301"
  },
+ "abg:141305": {
+  "deadline": "",
+  "first_seen": "2026-12-21",
+  "institution": "",
+  "last_seen": "2026-12-21",
+  "location": "",
+  "matched": [],
+  "posted": "21/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "MSCA en découverte de médicaments antiviraux Institut de la Recherche pour le Développement Thèse MONTPELLIER , Occitanie , France Une mission attractive Sous la responsabilité de votre encadrant de thèse ce projet doctoral proposé vise à concevoir des médicaments antiviraux ciblant l’ARN sous-génomique des flavivirus ( ... Expertises scientifiques : Biologie Ref. ABG-141305 21/12/2026 Sujet de Thèse Financement de l'Union européenne",
+  "title": "MSCA en découverte de médicaments antiviraux",
+  "uid": "abg:141305",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141305"
+ },
+ "abg:141306": {
+  "deadline": "",
+  "first_seen": "2026-12-21",
+  "institution": "",
+  "last_seen": "2026-12-21",
+  "location": "",
+  "matched": [
+   "informatique"
+  ],
+  "posted": "21/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "Exploitation de graphes de pangénomes pour l'haplotypage skimseq Institut de la Recherche pour le Développement Thèse MONTPELLIER , Occitanie , France Une mission attractive Les graphes de variation pangénomiques (PVG) permettent de représenter l’ensemble de la diversité génétique d’une espèce. Leur construction repose sur des assemb ... Expertises scientifiques : Informatique Ref. ABG-141306 21/12/2026 Sujet de Thèse Financement de l'Union européenne",
+  "title": "Exploitation de graphes de pangénomes pour l'haplotypage skimseq",
+  "uid": "abg:141306",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141306"
+ },
+ "abg:141309": {
+  "deadline": "",
+  "first_seen": "2026-12-21",
+  "institution": "",
+  "last_seen": "2026-12-21",
+  "location": "",
+  "matched": [
+   "informatique",
+   "recherche operationnelle"
+  ],
+  "posted": "21/12/2026",
+  "source": "ABG",
+  "src_key": "abg",
+  "summary": "Optimisation intégrée de la logistique d’entreposage : de la conception du réseau au rangement des produits Université de Technologie de Troyes Thèse Epinal , Grand Est , France Problématique : Ce projet de recherche s’inscrit dans un partenariat recherche entre le Laboratoire LIST3N de l’Université de Technologie de Troyes et la société MGIB (MG Industrial Business), contractant g ... Expertises scientifiques : Sciences de l’ingénieur - Informatique - Science de la donnée (stockage, sécurité, mesure, analyse) Mots clés : Recherche opérationnelle, logistique entreposage, rangement, gestion des",
+  "title": "Optimisation intégrée de la logistique d’entreposage : de la conception du réseau au rangement des produits",
+  "uid": "abg:141309",
+  "url": "https://emploi.abg.asso.fr/fr/candidatOffres/show/id_offre/141309"
+ },
  "adum:61622": {
   "deadline": "",
   "first_seen": "2026-11-26",
