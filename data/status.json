@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-26T11:04+00:00",
+ "run_at": "2026-12-26T16:59+00:00",
  "sources": [
   {
    "source": "adum",
@@ -7,7 +7,7 @@
    "count": 0,
    "new": 0,
    "matched": 0,
-   "seconds": 2.7,
+   "seconds": 2.4,
    "error": "ValueError: Invalid IPv6 URL"
   },
   {
@@ -16,7 +16,7 @@
    "count": 122,
    "new": 0,
    "matched": 25,
-   "seconds": 96.8,
+   "seconds": 96.7,
    "error": "",
    "note": ""
   },
@@ -26,19 +26,18 @@
    "count": 24,
    "new": 0,
    "matched": 1,
-   "seconds": 1.8,
+   "seconds": 2.5,
    "error": "",
    "note": ""
   },
   {
    "source": "cea",
-   "ok": true,
-   "count": 408,
+   "ok": false,
+   "count": 0,
    "new": 0,
-   "matched": 63,
-   "seconds": 28.1,
-   "error": "",
-   "note": ""
+   "matched": 0,
+   "seconds": 140.6,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)"
   },
   {
    "source": "inria",
@@ -46,7 +45,7 @@
    "count": 13,
    "new": 0,
    "matched": 1,
-   "seconds": 0.9,
+   "seconds": 3.0,
    "error": "",
    "note": ""
   },
@@ -61,7 +60,7 @@
   }
  ],
  "http_log": [
-  "200   190719B GET https://adum.fr/as/ed/propositionFR.pl?site=adumR",
+  "200   192262B GET https://adum.fr/as/ed/propositionFR.pl?site=adumR",
   "200    42453B GET https://emploi.abg.asso.fr/fr/candidatOffres",
   "200    24839B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/1",
   "200    24142B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/2",
@@ -101,15 +100,9 @@
   "200    10250B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/36",
   "200    10250B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/37",
   "200   245205B GET https://emploi.cnrs.fr/Rss/Offres.ashx",
-  "200     5908B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name",
-  "200     3302B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=2&_fields=id,name",
-  "200        2B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=3&_fields=id,name",
-  "200   257943B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=1&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   269622B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=2&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   263855B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=3&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   266501B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=4&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200    18986B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=5&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "400      156B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=6&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   293973B GET https://jobs.inria.fr/public/classic/en/offres"
+  "ERR https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
+  "ERR https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
+  "ERR https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name HTTPSConnectionPool(host='instn.cea.fr', port=443): Read timed out. (read timeout=40)",
+  "200   293995B GET https://jobs.inria.fr/public/classic/en/offres"
  ]
 }
