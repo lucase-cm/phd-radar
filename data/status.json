@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-28T13:22+00:00",
+ "run_at": "2026-12-28T21:42+00:00",
  "sources": [
   {
    "source": "adum",
@@ -7,7 +7,7 @@
    "count": 0,
    "new": 0,
    "matched": 0,
-   "seconds": 2.6,
+   "seconds": 2.3,
    "error": "ValueError: Invalid IPv6 URL"
   },
   {
@@ -16,7 +16,7 @@
    "count": 115,
    "new": 0,
    "matched": 25,
-   "seconds": 93.7,
+   "seconds": 92.4,
    "error": "",
    "note": ""
   },
@@ -26,7 +26,7 @@
    "count": 24,
    "new": 0,
    "matched": 1,
-   "seconds": 2.2,
+   "seconds": 2.1,
    "error": "",
    "note": ""
   },
@@ -36,7 +36,7 @@
    "count": 408,
    "new": 0,
    "matched": 63,
-   "seconds": 31.4,
+   "seconds": 31.3,
    "error": "",
    "note": ""
   },
@@ -46,7 +46,7 @@
    "count": 13,
    "new": 0,
    "matched": 1,
-   "seconds": 1.1,
+   "seconds": 1.6,
    "error": "",
    "note": ""
   },
@@ -56,7 +56,7 @@
    "count": 0,
    "new": 0,
    "matched": 0,
-   "seconds": 1.6,
+   "seconds": 0.2,
    "error": "error: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'"
   }
  ],
@@ -82,23 +82,23 @@
   "200    25549B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/17",
   "200    25624B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/18",
   "200    25485B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/19",
-  "200    25924B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/20",
-  "200    25665B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/21",
-  "200    26342B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/22",
-  "200    26115B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/23",
-  "200    26253B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/24",
-  "200    25617B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/25",
-  "200    25470B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/26",
-  "200    25496B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/27",
-  "200    25077B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/28",
-  "200    26096B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/29",
-  "200    26655B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/30",
-  "200    25398B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/31",
-  "200    24839B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/32",
-  "200    23867B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/33",
-  "200    24289B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/34",
-  "200    24289B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/35",
-  "200   246402B GET https://emploi.cnrs.fr/Rss/Offres.ashx",
+  "200    26125B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/20",
+  "200    25523B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/21",
+  "200    26234B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/22",
+  "200    26304B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/23",
+  "200    26317B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/24",
+  "200    25571B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/25",
+  "200    25574B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/26",
+  "200    24918B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/27",
+  "200    25480B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/28",
+  "200    26182B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/29",
+  "200    26456B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/30",
+  "200    25678B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/31",
+  "200    24627B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/32",
+  "200    23807B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/33",
+  "200    22575B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/34",
+  "200    22575B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/35",
+  "200   247123B GET https://emploi.cnrs.fr/Rss/Offres.ashx",
   "200     5908B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name",
   "200     3302B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=2&_fields=id,name",
   "200        2B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=3&_fields=id,name",
@@ -108,6 +108,6 @@
   "200   266501B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=4&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
   "200    18986B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=5&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
   "400      156B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=6&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   293967B GET https://jobs.inria.fr/public/classic/en/offres"
+  "200   293972B GET https://jobs.inria.fr/public/classic/en/offres"
  ]
 }
