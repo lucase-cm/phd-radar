@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-29T12:47+00:00",
+ "run_at": "2026-12-29T19:13+00:00",
  "sources": [
   {
    "source": "adum",
@@ -7,7 +7,7 @@
    "count": 0,
    "new": 0,
    "matched": 0,
-   "seconds": 2.8,
+   "seconds": 2.7,
    "error": "ValueError: Invalid IPv6 URL"
   },
   {
@@ -16,7 +16,7 @@
    "count": 115,
    "new": 0,
    "matched": 25,
-   "seconds": 90.6,
+   "seconds": 101.3,
    "error": "",
    "note": ""
   },
@@ -26,7 +26,7 @@
    "count": 18,
    "new": 0,
    "matched": 1,
-   "seconds": 2.0,
+   "seconds": 2.9,
    "error": "",
    "note": ""
   },
@@ -36,7 +36,7 @@
    "count": 408,
    "new": 0,
    "matched": 63,
-   "seconds": 29.1,
+   "seconds": 109.1,
    "error": "",
    "note": ""
   },
@@ -46,7 +46,7 @@
    "count": 13,
    "new": 0,
    "matched": 1,
-   "seconds": 1.0,
+   "seconds": 2.4,
    "error": "",
    "note": ""
   },
@@ -56,7 +56,7 @@
    "count": 0,
    "new": 0,
    "matched": 0,
-   "seconds": 0.7,
+   "seconds": 0.3,
    "error": "error: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'"
   }
  ],
@@ -108,6 +108,6 @@
   "200   266501B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=4&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
   "200    18986B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=5&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
   "400      156B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=6&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   287387B GET https://jobs.inria.fr/public/classic/en/offres"
+  "200   289473B GET https://jobs.inria.fr/public/classic/en/offres"
  ]
 }
