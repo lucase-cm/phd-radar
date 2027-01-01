@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T00:24+00:00",
+ "run_at": "2027-01-01T12:56+00:00",
  "sources": [
   {
    "source": "adum",
@@ -7,7 +7,7 @@
    "count": 0,
    "new": 0,
    "matched": 0,
-   "seconds": 3.6,
+   "seconds": 3.1,
    "error": "ValueError: Invalid IPv6 URL"
   },
   {
@@ -16,7 +16,7 @@
    "count": 96,
    "new": 0,
    "matched": 23,
-   "seconds": 85.9,
+   "seconds": 86.1,
    "error": "",
    "note": ""
   },
@@ -26,7 +26,7 @@
    "count": 14,
    "new": 0,
    "matched": 1,
-   "seconds": 1.7,
+   "seconds": 2.0,
    "error": "",
    "note": ""
   },
@@ -36,7 +36,7 @@
    "count": 408,
    "new": 0,
    "matched": 63,
-   "seconds": 30.3,
+   "seconds": 58.3,
    "error": "",
    "note": ""
   },
@@ -46,7 +46,7 @@
    "count": 12,
    "new": 0,
    "matched": 1,
-   "seconds": 1.1,
+   "seconds": 1.4,
    "error": "",
    "note": ""
   },
@@ -56,7 +56,7 @@
    "count": 0,
    "new": 0,
    "matched": 0,
-   "seconds": 2.6,
+   "seconds": 0.8,
    "error": "error: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'"
   }
  ],
@@ -95,7 +95,7 @@
   "200    24093B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/30",
   "200    10250B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/31",
   "200    10250B POST https://emploi.abg.asso.fr/fr/candidatOffres/recherche/page/32",
-  "200   198812B GET https://emploi.cnrs.fr/Rss/Offres.ashx",
+  "200   199936B GET https://emploi.cnrs.fr/Rss/Offres.ashx",
   "200     5908B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=1&_fields=id,name",
   "200     3302B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=2&_fields=id,name",
   "200        2B GET https://instn.cea.fr/wp-json/wp/v2/thematique-these?per_page=100&page=3&_fields=id,name",
@@ -105,6 +105,6 @@
   "200   266501B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=4&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
   "200    18986B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=5&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
   "400      156B GET https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=6&_fields=id,date,modified,link,title,excerpt,content,thematique-these",
-  "200   278494B GET https://jobs.inria.fr/public/classic/en/offres"
+  "200   278491B GET https://jobs.inria.fr/public/classic/en/offres"
  ]
 }
