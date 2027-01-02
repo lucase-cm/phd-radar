@@ -15778,6 +15778,21 @@
   "uid": "cnrs:UMR8044-JOECAU-006",
   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8044-JOECAU-006/Default.aspx"
  },
+ "cnrs:UMR8134-DANFLO-001": {
+  "deadline": "",
+  "first_seen": "2027-01-02",
+  "institution": "",
+  "last_seen": "2027-01-02",
+  "location": "France",
+  "matched": [],
+  "posted": "Sat, 02 Jan 2027",
+  "source": "CNRS",
+  "src_key": "cnrs",
+  "summary": "",
+  "title": "doctorant (H/F) - projet NESPAMEX (CHAMPS SUR MARNE - Île-de-France) Ref:UMR8134-DANFLO-001",
+  "uid": "cnrs:UMR8134-DANFLO-001",
+  "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8134-DANFLO-001/Default.aspx"
+ },
  "cnrs:UMR8172-DOMVOL-013": {
   "deadline": "",
   "first_seen": "2026-11-26",
